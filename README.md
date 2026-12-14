@@ -1,2 +1,2 @@
 # Python-practice
-My Python  practice : converting seconds to hours , minutes and seconds.
+1_ My Python  practice :  a time converter and an age calculator .
